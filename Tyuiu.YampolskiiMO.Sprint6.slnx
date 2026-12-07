@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Task0/">
+    <Project Path="Tyuiu.YampolskiiMO.Sprint6.Task0.V6/Tyuiu.YampolskiiMO.Sprint6.Task0.V6.csproj" />
+    <Project Path="Tyuiu.YampolskiiMO.Sprint6.Task0.V6.Lib/Tyuiu.YampolskiiMO.Sprint6.Task0.V6.Lib.csproj" />
+    <Project Path="Tyuiu.YampolskiiMO.Sprint6.Task0.V6.Test/Tyuiu.YampolskiiMO.Sprint6.Task0.V6.Test.csproj" />
+  </Folder>
+</Solution>
