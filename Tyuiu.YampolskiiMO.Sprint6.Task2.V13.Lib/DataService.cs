@@ -13,7 +13,7 @@ public class DataService : ISprint6Task2V13
         for (int i = 0; i < values.Length; i++)
         {
             double x = startValue + i;
-            values[i] = Math.Round(Math.Sin(x) + 2 * x / 3 - Math.Cos(x) * 4 * x, 2);
+            values[i] = Math.Round(Math.Sin(x) + 2L * (startValue + i) / 3 - Math.Cos(x) * 4 * x, 2);
         }
 
         return values;

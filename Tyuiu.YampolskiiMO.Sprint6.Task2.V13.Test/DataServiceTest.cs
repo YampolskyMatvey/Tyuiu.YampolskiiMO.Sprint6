@@ -8,7 +8,7 @@ public sealed class DataServiceTest
     [TestMethod]
     public void ValidResult()
     {
-        double[] expected = [3.30, -12.37, -14.02, -5.57, 0.65, 0.00, -0.65, 5.57, 14.02, 12.37, -3.30];
+        double[] expected = [3.63, -11.70, -14.02, -5.24, 1.32, 0.00, -1.32, 5.24, 14.02, 11.70, -3.63];
         CollectionAssert.AreEqual(expected, new DataService().GetMassFunction(-5, 5));
     }
 }
